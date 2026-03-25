@@ -1,0 +1,1 @@
+# Verifica matrici fila A
